@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Raport o sprzedaży</title>
+  
+</head>
+<body>
+  <script>
+
+//program pobiera wartości transakcji z poszczególnych miesięcy następnie je sumuje i oblicza średnią
+  var months = new Array(12);
+  var monthSales = new Array(12);
+  months[0] = "Styczeń";
+  months[1] = "Luty";
+  months[2] = "Marzec";
+  months[3] = "Kwiecień";
+  months[4] = "Maj";
+  months[5] = "Czerwiec";
+  months[6] = "Lipiec";
+  months[7] = "Sierpień";
+  months[8] = "Wrzesień";
+  months[9] = "Październik";
+  months[10] = "Listopad";
+  months[11] = "Grudzień";
+  var totalSales = 0;
+
+  for (i = 0; i < 12; i++)
+   {
+    checker = "Jaka była wartość w następującym miesiącu: ";
+    checker += months[i];
+    monthSales[i] = prompt(checker);
+    totalSales += parseFloat(monthSales[i]);
+   }
+  for (i = 0; i < 12; i++)
+   {
+    document.write(months[i]+" - sprzedaż w tym miesiącu to ");
+    document.write(monthSales[i]+" złotych<br>");
+   }
+    document.write("<p>Łączna sprzedaż w tym roku wyniosła ");
+    document.write(totalSales+" zł<br>");
+    var avgSales = totalSales / 12;
+    document.write("Średnia sprzedaż miesięczna wyniosła ");
+    document.write(avgSales+" zł<br>");
+
+
+ </script>
+</body>
+</html>

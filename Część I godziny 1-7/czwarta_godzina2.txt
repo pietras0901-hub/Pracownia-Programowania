@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>U Zosi</title>
+</head>
+<body>
+ <script>
+//bardziej praktyczne zastosowanie danych wejœciowych i wyjœciowych
+//program wyœwietla informacjê o sprzedanych produktach
+
+document.write("Witamy u Zosi!<br>");
+document.write("Zapraszamy do kasy!<br><br>");
+candy = prompt("Ile batoników zakupiono?");
+soda = prompt("Ile puszek napoju zakupiono?");
+gas = prompt("Ile kwiatów zakupiono?");
+
+//Ten fragment bierze ka¿d¹ wartoœæ i mno¿y j¹ przez cenê jednostkow¹ produktu
+
+candytotal = candy * 1.00;
+sodatotal = soda * 1.50;
+gastotal = gas * 3.879;
+
+subtotal = candytotal + sodatotal + gastotal;
+
+//nie zapomnij o podatku od towarów i us³ug tu wynosi 7,25 %
+tax = subtotal * .0725;
+
+receipt = "Produkt iloœæ wartoœæ\n";
+receipt += "-------------------------------\n";
+receipt += "Baton     " + candy + "  " + candytotal + "z³";
+receipt += "\n";
+receipt += "Napój     " + soda + "  " + sodatotal + "z³";
+receipt += "\n";
+receipt += "Kwiaty    " + gas + "  " + gastotal + "z³";
+receipt += "\n";
+receipt += "-------------------------------\n";
+receipt += "Netto     " + subtotal + "z³";
+receipt += "\nPodatek " + tax + "z³";
+receipt += "\nBrutto  " + (subtotal+tax) + "z³";
+receipt += "\n\nMI£EGO DNIA!\n";
+
+alert(receipt);
+
+</script>
+</body>
+</html>

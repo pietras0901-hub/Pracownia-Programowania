@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sortowanie bąbelkowe</title>
+  
+</head>
+<body>
+  <script>
+  var values = new Array(10, 54, 34, 21, 23);
+  var temp;
+  
+//pętla zewnętrzna
+
+  for (pass = 0; pass < 5; pass++)
+   {
+    //pętla wewnętrzna z porównaniami
+    for (ctr = 0; ctr < 5; ctr++)
+    {
+     if (values [ctr] > values [ctr+1])
+      {
+       temp = values[ctr]
+       values[ctr] = values[ctr+1];
+       values[ctr+1} = temp;
+      }
+    }
+  }
+//po zakończeniu obu pętli można wyświetlić posortowaną tablicę
+  document.write("Oto posortowana tablica...<br>");
+  for (i = 0; i < 5; i++)
+   {
+     document.write(values[i]+"<br>");
+   }
+ 
+
+ </script>
+</body>
+</html>

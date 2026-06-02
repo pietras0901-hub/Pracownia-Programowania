@@ -1,0 +1,35 @@
+<! DOCTYPE html>
+<html>
+<head>
+  <title>Ocenianie prac</title>
+</head>
+<body>
+  <script>
+
+//program wykonuje pętle do momentu kiedy nauczyciel nie ma dodatkowych uczniów do wprowadzernia
+
+
+  var names = new Array();
+  var grades = new Array();
+  var ans = 'T';
+  i = 0;
+  total = 0;
+  while (ans == 'T')
+  {
+   names[i] = prompt("Wprowadź imię ucznia: ");
+   grades[i] = prompt("Ile punktów uzyskała ta osoba?");
+   total += parseFloat(grades[i]);
+   ans = prompt("Czy chcesz wprowadzić kolejne wyniki? (T/N)");
+   i++;
+  }
+  for (j = 0; j < i; j++)
+  {
+   document.write(names[j]+": liczba punktów to "+grades[j]+"!<br>");
+  }
+  average = total / j;
+  document.write("Średnia klasy wynosi " + average);
+  
+ 
+  </script>
+</body>
+</html>

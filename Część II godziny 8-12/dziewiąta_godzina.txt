@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Zabawa w zgadywanie liczb</title>
+</head>
+<body>
+  <script>
+
+//generuję liczbę losową z przedziału 1 - 100
+
+  var compNum = Math.floor(Math.random()*100)+1;
+  var tries = 0;
+  alert("TO ZABAWA W ZGADYWANIE!");
+  alert("Mam na myśli liczbę z przedziału od 1 do 100");
+  do
+   {
+    guess = prompt("Jak sądzisz co to za liczba?");
+    if (guess < compNum){
+    document.write(guess+" to za niska wartość! Spróbuj ponownie");
+    document.write("<br>");
+   }
+    else if (gues > compNum){
+    document.write(guess+" to za wysoka wartość! Spróbuj ponownie");
+    document.write("<br>");
+   }
+    tries++;
+ } while (guess != compNum);
+  alert("Odgadłeś! Liczba prób to "+tries+"."):
+
+
+ </script>
+</body>
+</html>

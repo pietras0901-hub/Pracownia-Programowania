@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Program do podawania imienia i nazwiska </title>
+</head>
+<body>
+  <script>
+
+// Program wyœwietla u¿ytkownikowi pytanie o imiê i
+// nazwisko nastêpnie wyœwietla je w formacie "nazwisko, imiê"
+
+//Pytanie u¿ytkownika o imiê
+ var fname = prompt("Jak masz na imiê? ");
+
+//pytanie u¿ytkownika o nazwisko
+ var lname = prompt("Jak masz na nazwisko? ");
+
+//Tworzenie zmiennej z separatorem przecinka
+ var commasep = ", ";
+ alert("Najpierw imiê: " + fname + " " + lname);
+ alert("Najpierw nazwisko: " + lname + commasep + fname);
+
+ </script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<! DOCTYPE html>
+<html>
+<head>
+  <title>Rozgałezienie za pomocą instrukcji if</title>
+</head>
+<body>
+  <script>
+
+//program decydujący jaką premię wypłacić sprzedawcy
+
+//pobieranie imienia i obrotu sprzedawcy
+  var salesname = prompt("Podaj imię sprzedawcy: ");
+  var saleslot = prompt("Podaj obrót z ostatniego miesiąca: ");
+
+  if (saleslot < 5000)
+  {
+   bonus = 0;
+   dayOff = 0;
+  }
+  else
+  {
+   bonus = 25;
+   dayOff = 2;
+  }
+  document.write(salesname+" otrzymał premię ");
+  document.write(bonus+" zł i "+dayOff);
+  document.write(" dni urlopu.<p>");
+  </script>
+</body>
+</html>

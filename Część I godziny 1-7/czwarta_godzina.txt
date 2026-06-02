@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Obliczanie powierzchni ko³a</title>
+</head>
+<body>
+  <script>
+
+// Program obliczaj¹cy i wyœwietlaj¹cy powierzchniê ko³a oraz po³owê 
+  var pi = 3.14159 //wartoœæ liczby pi
+// wyœwietlanie proœby do u¿ytkownika o podanie wielkoœci ko³a
+  var radius = prompt("Jaki jest promieñ ko³a?");
+
+// Obliczanie powierzchni ca³ego ko³a
+  var area = pi * radius * radius;
+
+//zapisanie fragmentów komunikatu dla u¿ytkownika w 
+//³añcuchach znaków pozwala zaprezentowaæ ³añcuchy
+//i sprawia ¿e wywo³anie alert mieœci siê w jednym wierszu
+
+  var message1 = "Powierzchnia ko³a o promieniu ";
+  var message2 = " wynosi ";
+  alert(message1 + radius + message2 + area);
+
+  alert("Powierzchnia po³owy ko³a to " + area/2);
+
+  </script>
+</body>
+</html>

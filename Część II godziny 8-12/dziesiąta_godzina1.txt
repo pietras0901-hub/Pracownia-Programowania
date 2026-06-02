@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Program oparty na funkcjach</title>
+ 
+  <script>
+
+//Pobieranie wartości do posortowania
+  function askForData(values, size)
+   {
+   for (i = 0; i < size; i++)
+    {
+     values[i] = parseFloat(prompt("Wprowadź liczbę: "));
+    }
+   }
+
+//Podwójna pętla for
+  function sortData(values, size)
+   {
+   for (pass = 0; pass < size; pass++)
+    {
+    for (ctr = 0; ctr < size; ctr++)
+     {
+      if (values[ctr] > values[ctr+1])
+       {
+        temp = values[ctr];
+        values[ctr] = values[ctr+1];
+        values[ctr+1] = temp;
+       }
+     }
+    }
+   }
+  function printData(values, size)
+   {
+   for (i = 0; i < size; i++)
+    {
+     document.write(values[i]+"<br>");
+    }
+   }
+   </script>
+  </head>
+  <body>
+   <script>
+ 
+//program wykorzystuje funkcje do pobrania zbioru wartości i ich po sortowania
+  
+
+  var size = prompt("Ile liczb chcesz podać?");
+  Values = new Array(size);
+
+//pobieranie danych
+  askForData(Values, size);
+
+  document.write("Przed posortowaniem<br>");
+  printData(Values, size);
+
+//Teraz można posortować liczby
+  sortData(Values, size)
+ 
+//Ponowne wyświetlanie danych w celu pokazania wyników po sortowania
+  document.write("Po sortowaniu<br>");
+  printData(Values, size);
+  
+ 
+  
+
+ </script>
+</body>
+</html>

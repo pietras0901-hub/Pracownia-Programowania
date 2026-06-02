@@ -1,0 +1,29 @@
+<! DOCTYPE html>
+<html>
+<head>
+  <title>Ocenianie prac</title>
+</head>
+<body>
+  <script>
+
+//program pyta ile uczniów liczy klasa a następnie wyświetla ich oceny
+
+
+  var names = new Array();
+  var grades = new Array();
+  var students = prompt("Ilu uczniów jest w klasie?");
+
+  for (i = 0; i <students; i++)
+  {
+   names[i] = prompt("Wprowadź imię ucznia: ");
+   grades[i] = prompt("Ile punktów uzyskała ta osoba?");
+  }
+  for (i = 0; i <students; i++)
+  {
+   document.write(names[i]+": liczba punktów to "+grades[i]+"!<br>");
+  }
+  
+ 
+  </script>
+</body>
+</html>

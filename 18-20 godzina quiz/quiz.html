@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8">
+    <title>Quiz utworzony za pomocą Ajax-a</title>
+    <script type="text/javascript" src="ajax.js"></script>
+  </head>
+  <body>
+    <h1>Przykładowy quiz utworzony za pomocą AJAX-a</h1>
+    <form method="post" action="">
+      <p><input type="button" value="Uruchom quiz" id="startq" /></p>
+      <p><strong>Pytanie:</strong>
+        <span id="question">[wciśnij przycisk aby rozpocząć quiz]</span>
+      </p>
+      <p><strong>Odpowiedź:</strong>
+        <input type="text" name="answer" id="answer" />
+      </p>
+      <p><input type="button" value="Wyślij odpowiedź" id="submit" /></p>
+    </form>
+
+    <script type="text/javascript" src="quiz.js"></script>
+  </body>
+</html>
+

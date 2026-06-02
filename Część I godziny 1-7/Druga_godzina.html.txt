@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>Haiku w witrynie</h1>
+
+<script>
+
+// Otwieraj¹ce i zamykaj¹ce znaczniki <p>
+// sprawiaj¹ ¿e ka¿dy z trzech wersów
+// poematu znajduje siê w osobnej linii.
+
+document.write("<p>JavaScript rz¹dzi!</p>");
+document.write("<p>Z ka¿d¹ godzin¹ programujê coraz lepiej!</p>");
+document.write("<p>Wkrótce bêdê pisaæ wiêcej kodu!</p>");
+</script>
+
+</body>
+</html>

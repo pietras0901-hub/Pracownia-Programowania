@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+// program obliczaj¹cy i wyœwietlaj¹cy powierzchniê
+// ko³a i powierzchniê jego po³owy
+document.write("Powierzchnia ko³a o promieniu 3 wynosi ");
+document.write(3.1416 * 3 * 3);
+document.write("<br>Powierzchnia po³owy tego ko³a to ");
+document.write(3.1416 * 3 * 3 / 2);
+</script>
+
+</body>
+</html>

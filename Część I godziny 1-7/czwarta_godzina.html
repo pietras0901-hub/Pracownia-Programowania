@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Obliczanie powierzchni koła</title>
+</head>
+<body>
+  <script>
+
+// Program obliczający i wyświetlający powierzchnię koła oraz połowę 
+  var pi = 3.14159 //wartość liczby pi
+// wyświetlanie prośby do użytkownika o podanie wielkości koła
+  var radius = prompt("Jaki jest promień koła?");
+
+// Obliczanie powierzchni całego koła
+  var area = pi * radius * radius;
+
+//zapisanie fragmentów komunikatu dla użytkownika w 
+//łańcuchach znaków pozwala zaprezentować łańcuchy
+//i sprawia że wywołanie alert mieści się w jednym wierszu
+
+  var message1 = "Powierzchnia koła o promieniu ";
+  var message2 = " wynosi ";
+  alert(message1 + radius + message2 + area);
+
+  alert("Powierzchnia połowy koła to " + area/2);
+
+  </script>
+</body>
+</html>

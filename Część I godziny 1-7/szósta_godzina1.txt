@@ -1,0 +1,33 @@
+<! DOCTYPE html>
+<html>
+<head>
+  <title>Rozgałezienia za pomocą instrukcji if</title>
+</head>
+<body>
+  <script>
+
+//program ilustrujący połączenie kilku instrukcji if i else
+
+//pobieranie dnia w którym urodził się użytkownik
+  var bdate = prompt("Którego dnia miesiąca się urodziłeś?");
+  
+  if (bdate <= 7)
+  {
+   document.write("Pierwszy tydzień miesiąca");
+  }
+  else if (bdate <= 18)
+  {
+   document.write("Środek miesiąca");
+   
+  }
+  else if (bdate <= 31)
+  {
+   document.write("Koniec miesiąca");
+  }
+  else
+  {
+   document.write("To chyba nie jest poprawny dzień miesiąca");
+  }
+  </script>
+</body>
+</html>

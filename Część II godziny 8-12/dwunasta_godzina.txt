@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Witamy u Zosi</title>
+  <script>
+    // Tworzenie przewijanego komunikatu
+    var scrollMsg = "Sklep jest otwarty od 9.00 do 22.00 ";
+    scrollMsg += "Oferujemy największy wybór produktów w ";
+    scrollMsg += "obszarze trzech województw. ";
+    scrollMsg += "Nikt nie pobije naszych cen! ";
+
+    // Informacje o trzech produktach
+    function Product1Info() {
+      alert("Produkt na lato! Wyprzedaż do końca wakacji - jedyne 9,99 zł.");
+    }
+
+    function Product2Info() {
+      alert("Prawdziwy bestseller! Okazja za 19,50 zł.");
+    }
+
+    function Product3Info() {
+      alert("Może być Twój już za 1,99 zł!");
+    }
+
+    // Funkcja przewijająca komunikat
+    var beginPos = 0;
+    function scrollingMsg() {
+      var msgLength = scrollMsg.length;
+      document.msgForm.scrollMsgBox.value =
+        scrollMsg.substring(beginPos, msgLength) + scrollMsg.substring(0, beginPos);
+      beginPos++;
+      if (beginPos > msgLength) {
+        beginPos = 0;
+      }
+      setTimeout(scrollingMsg, 90);
+    }
+  function readCookie(c_name)
+  {
+   var c_value = document.cookie;
+   var c_start = c_value.indexOf(" " + c_name + "=");
+   if (c_start == -1)
+   {
+     c_value = null;
+   }
+   else
+   {
+     c_start = c_value.indexOf("=", c_start) + 1;
+     var c_end = c_value.indexOf(";", c_start);
+     if (c_end == -1)
+     {
+       c_end = c_value.length;
+     }
+     c_value = unescape(c_value.substring(c_start,c_end));
+   }
+   return c_value;
+  }
+  function writeCookie(c_name,value,exdays)
+  {
+    var exdate=new Date();
+    exdate.setDate(exdate.getDate() + exdays);
+    var c_value=escape(value) + ((exdays==null) ? "" : "; expires="+exdate.
+      toUTCString());
+    document.cookie=c_name + "=" + c_value;
+  }
+ 
+  function checkCookie()
+  {
+    var username=readCookie("username");
+    if (username!=null && username!="")
+    {
+     alert("Witamy ponownie, "+username);
+    }
+    else
+    {
+     username=prompt("Wprowadź imię:","");
+     if (username !=null && username!="")
+    {
+     writeCookie("username",username,365);
+    }
+   } 
+  }
+  function loadfunctions()
+  {
+   scrollingMsg();
+   checkCookie();
+  }
+  </script>
+</head>
+
+<body bgcolor="white" onload="loadfunctions()">
+  <h1>U Zosi<br>Kupuj u nas!</h1>
+  Mamy wszystko czego potrzebujesz!<br>
+
+  <img src="product1.jpg" height="300px" width="200px" border="5" style="border-color:blue;"
+    onmouseover="Product1Info()" />
+  <img src="product2.jpg" height="300px" width="200px" border="5" style="border-color:red;"
+    onmouseover="Product2Info()" />
+  <img src="product3.jpg" height="300px" width="200px" border="5" style="border-color:black;"
+    onmouseover="Product3Info()" />
+
+  <form name="msgForm">
+    <input type="text" name="scrollMsgBox" size="88" readonly />
+  </form>
+
+  <p>&nbsp;</p>
+  <p><b>Dziękujemy za zakupy u Zosi</b>.</p>
+</body>
+</html>

@@ -1,0 +1,18 @@
+// Prosty aplet javy
+
+import java.applet.*; // Niezbędne pliki pomocnice
+import java.awt.*;
+
+// Klasa główna
+public class Simple extends Applet {
+  public void init() {
+    resize(320, 240); //wielkość okna apletu
+  }
+
+  public void paint (Graphics g) {
+    // zmiana dalszego tekstu na kolor czerwony
+    g.setColor(Color.red);
+    // wyświetlanie prostego komunikatu w oknie
+    g.drawString("Uwolnić związane czasopisma!", 75, 100);
+  }
+}

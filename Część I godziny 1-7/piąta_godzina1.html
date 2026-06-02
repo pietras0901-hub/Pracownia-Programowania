@@ -1,0 +1,32 @@
+<! DOCTYPE html>
+<html>
+<head>
+  <title>Sprawdzanie obliczeń</title>
+</head>
+<body>
+  <script>
+
+//program pobiera dwie liczby i wykonuje na nich różne operacje matematyczne
+
+//prośba o podanie pierwszej liczby
+  var a = prompt("Wprowadź pierwszą liczbę");
+
+//prośba o podanie drugiej liczby
+  var b = prompt("Wprowadź drugą liczbę");
+
+  c = parseFloat(a) + parseFloat(b);
+  document.write(a+' + '+ b +' = '+ c +'<br>');
+  c = a - b;
+  document.write(a+' - '+ b +' = '+ c +'<br>');
+  c = a * b;
+  document.write(a+' X '+ b +' = '+ c +'<br>');
+  c = a / b;
+  document.write(a+' / '+ b +' = '+ c +'<br>');
+  c = a % b;
+  document.write(a+' % '+ b +' = '+ c +'<br>');
+  c = Math.pow(a,b);
+  document.write(a+' ^ '+ b +' = '+ c +'<br>');
+
+  </script>
+</body>
+</html>

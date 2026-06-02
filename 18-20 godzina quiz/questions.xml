@@ -1,0 +1,11 @@
+<?xml version="1.0" ?>
+<questions>
+  <q>Jaki obiekt DOM zawiera informację o adresie URL okna?</q>
+  <a>location</a>
+  <q>Która metoda obiektu document wyszukuje element w tym obiekcie?</q>
+  <a>getElementById</a>
+  <q>Zmienna zadeklarowana poza funkcją jest globalna czy lokalna?</q>
+  <a>Globalna</a>
+  <q>Jak nazywa się formalny standard opisujący język JavaScript?</q>
+  <a>ECMAScript</a>
+</questions>

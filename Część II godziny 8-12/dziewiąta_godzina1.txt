@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>U Zosi</title>
+  <script src='funkcja.js'></script>
+</head>
+<body>
+  <script>
+
+//program pobiera wartości transakcji z każdego miesiąca
+  var months = new Array(12);
+  var monthSales = new Array(12);
+  months[0] = "Styczeń";
+  months[1] = "Luty";
+  months[2] = "Marzec";
+  months[3] = "Kwiecień";
+  months[4] = "Maj";
+  months[5] = "Czerwiec";
+  months[6] = "Lipiec";
+  months[7] = "Sierpień";
+  months[8] = "Wrzesień";
+  months[9] = "Październik";
+  months[10] = "Listopad";
+  months[11] = "Grudzień";
+
+  for (i = 0; i < 12; i++)
+   {
+    checker = "Podaj wartość transakcji z następującego miesiąca: ";
+    checker += months[i];
+    monthSales[i] = prompt(checker);
+   }
+  for (i = 0; i < 12; i++)
+   {
+    document.write(months[i]+" - sprzedaż w tym miesiącu to ");
+    document.write(monthSales[i]+" złotych<br>");
+   }
+
+//wywołanie funkcji w celu jej przetestowania
+  storeInfo()
+  document.write("<p><p>Promocja jabłek!<br>");
+  document.write("3 kilogramy za 5 złotych<br>");
+
+ </script>
+</body>
+</html>

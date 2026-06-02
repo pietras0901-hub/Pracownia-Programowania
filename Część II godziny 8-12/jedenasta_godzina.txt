@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Zdjęcia rodzinne</title>
+  <script>
+    // Najpierw utwórz tablicę zdjęć
+    var famPhotos = new Array();
+    famPhotos[0] = new Image();
+    famPhotos[0].src = "Malwina.png";
+    famPhotos[1] = new Image();
+    famPhotos[1].src = "Jowita.png";
+    famPhotos[2] = new Image();
+    famPhotos[2].src = "Milena.png";
+    famPhotos[3] = new Image();
+    famPhotos[3].src = "Piotr.png";
+    famPhotos[4] = new Image();
+    famPhotos[4].src = "Rodzina.png";
+
+    var i = 0;
+    function rotator() {
+      document.getElementById("image1").src = famPhotos[i].src;
+      i++;
+      if (i === famPhotos.length) {
+        i = 0;
+      }
+      setTimeout(rotator, 2000);
+    }
+  </script>
+</head>
+<body onload="rotator()" style="background-color:#333; color:white; text-align:center;">
+  <h1>CZAS NA ZDJĘCIA RODZINNE</h1>
+  <p>Oto nasza sesja rodzinna...</p>
+  <div id="img">
+    <img id="image1" height="600" width="400" border="5" style="border-color:white;" />
+  </div>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Obliczanie powierzchni ko³a</title>
+</head>
+<body>
+  <script>
+// Program obliczaj¹cy powierzchniê ko³a i jego po³owy
+  var pi = 3.14159; //wartoœæ liczby pi
+  var radius = 3; //promieñ ko³a
+// Obliczanie powierzchni ko³a
+  var area = pi * radius * radius;
+  alert("Powierzchnia ko³a o promieniu 3 wynosi " + area);
+
+  alert("Powierzchnia po³owy ko³a to " + area/2);
+  </script>
+</body>
+</html>
+
+  
